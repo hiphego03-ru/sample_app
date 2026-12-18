@@ -24,6 +24,7 @@ class UsersSignupTest < ActionDispatch::IntegrationTest
     follow_redirect!
     assert_response :success
     assert_select "title", "Example User | Ruby on Rails Tutorial Sample App"
+    assert_not flash.empty?
   end
   # test "the truth" do
   #   assert true
